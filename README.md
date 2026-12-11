@@ -20,9 +20,8 @@ Read the setup steps and check which driver the example needs.
 A small Windows application that creates a **virtual USB HID mouse** with
 **[Vdevice](https://github.com/TitanCSA/Vdevice)** and sends real mouse reports.
 The device connects automatically when the application opens and disconnects
-when it closes. The interface and complete application source are included. The matching timed
-demo driver source is available under [driver/](driver/README.md); full/commercial
-driver source and private signing or activation material remain excluded.
+when it closes. The interface and complete application source are included.
+The signed Vdevice installer is available with the release.
 
 **[Download](https://github.com/TitanCSA/Virtual-mouse-input/releases/latest)** |
 [Vdevice driver and SDK](https://github.com/TitanCSA/Vdevice) |
@@ -99,13 +98,6 @@ not an assigned production USB identity.
 
 ## Build from source
 
-The matching Vdevice timed demo driver source is available under
-[driver/](driver/README.md). Its [file-specific license map](driver/LICENSE-MAP.txt)
-retains the existing MIT grants and identifies the files with separate
-evaluation-source terms. The published source copy does not establish byte-for-byte
-reproduction of the signed package; its driver build outputs are unsigned.
-Full/commercial driver source and private signing or activation material remain
-excluded.
 
 Install **Visual Studio 2022 Desktop development with C++**, a Windows SDK and
 **CMake**. From the repository directory:
